@@ -1,0 +1,31 @@
+# Anchor & Solana
+.anchor/
+target/
+test-ledger/
+**/*.rs.bk
+
+# Node/Yarn (kalau nanti tambah frontend)
+node_modules/
+yarn-error.log
+.yarn/
+
+# macOS
+.DS_Store
+
+# Keypairs & secrets — JANGAN PERNAH commit ini!!
+*.keypair
+*.json
+!Anchor.toml
+!Cargo.toml
+!package.json
+!tsconfig.json
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+.env
+.DS_Store
